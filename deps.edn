@@ -18,7 +18,7 @@
  ;; rejects, so the old pin no longer loads.
  :deps {io.github.jolt-lang/time
         {:git/url "https://github.com/jolt-lang/time"
-         :git/tag "v0.0.26" :git/sha "8b92782b6282e12072642e180fe06efc784c316f"}}
+         :git/tag "v0.1.2" :git/sha "ee6a3d33b74c7aef96ec096c254e5427a8a624c8"}}
 
  ;; glitter.nexus.action-log-test dispatches through nexus.core/dispatch to
  ;; exercise the action-log interceptor against a REAL dispatch, not a mock
